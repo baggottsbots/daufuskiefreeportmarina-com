@@ -157,6 +157,7 @@ p{margin:0 0 1em}p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn:hover,.sis a:hover{transform:none}}
 
 
+@media(max-width:900px){.nav-inner{padding-block:14px}}
 .coords{font-family:var(--font-display);letter-spacing:.18em;font-size:.95rem;color:rgba(255,255,255,.8);margin-top:22px;text-transform:uppercase}
 .card p.price{font-family:var(--font-display);font-weight:700;font-size:clamp(2.6rem,6vw,4rem);line-height:1;color:var(--on-dark-head)}
 .price small{font-size:.38em;letter-spacing:.1em;color:var(--accent);margin-left:6px}
